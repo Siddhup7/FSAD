@@ -1,0 +1,10 @@
+/* Import Global Theme */
+@import './theme.css';
+
+/* Base Global Styles */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
