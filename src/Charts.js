@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+// Charts components
 
 export function StatsCard({ title, value, subtitle, color = "#3B82F6", icon, trend }) {
   return (

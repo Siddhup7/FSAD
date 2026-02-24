@@ -1,6 +1,5 @@
 import { useNavigate, Link } from "react-router-dom";
 import { useContext, useState } from "react";
-import CitizenNavbar from "./CitizenNavbar";
 import { IssueContext } from "./IssueContext";
 
 const LOCATION_DATA = {
@@ -268,11 +267,10 @@ function ReportIssue() {
             Report an Issue
           </h2>
           <p style={{
-            margin: 0,
+            margin: "0 auto",
             color: "var(--text-secondary)",
             fontSize: "15px",
-            maxWidth: "500px",
-            margin: "0 auto"
+            maxWidth: "500px"
           }}>
             Help us improve your community by reporting issues in your area. Your feedback matters!
           </p>
